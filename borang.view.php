@@ -44,12 +44,6 @@
                         Borang Permohonan Cuti
                     </h3>
 
-                    <!-- Paparan sumber data -->
-                    <div class="alert alert-info">
-                        Sumber data dipilih:
-                        <strong><?= htmlspecialchars($sumber) ?></strong>
-                    </div>
-
                     <!-- Mesej berjaya -->
                     <?php if (!empty($mesej_berjaya)): ?>
                         <div class="alert alert-success">
@@ -215,11 +209,6 @@
 
                 </div>
             </div>
-
-            <p class="text-center text-muted small mt-3">
-                Sistem Permohonan Cuti Pelajar
-            </p>
-
         </div>
     </div>
 </div>
